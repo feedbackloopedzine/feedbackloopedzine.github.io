@@ -3,8 +3,11 @@
 # Edit theme's home layout instead if you wanna make some changes
 # See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
-layout: home #choose site layout. Single is a single blog post style site "home" is default
-author_profile: true #true or false turns author_profile on or off
+#choose site layout. "single" is a single blog post style site "home" is default
+layout: single 
+
+#true or false turns author_profile on or off on landing page
+author_profile: true 
 
 #content appears when typed below the three hyphons 
 ---
