@@ -11,6 +11,3 @@ author_profile: true
 
 #content appears when typed below the three hyphons 
 ---
-
-
-
