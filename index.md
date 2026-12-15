@@ -12,8 +12,5 @@ author_profile: true
 #content appears when typed below the three hyphons 
 ---
 
-This is a test of the landing page. I am an **astronaut** and looking to write a blog about some stuff and things. My main projects are:
-- Project 1
-- Project 2
-- Project 3
+
 
