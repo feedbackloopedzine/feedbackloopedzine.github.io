@@ -4,7 +4,7 @@
 # See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
 #choose site layout. "single" is a single blog post style site "home" is default
-layout: home 
+layout: splash 
 
 #true or false turns author_profile on or off on landing page
 author_profile: true 
