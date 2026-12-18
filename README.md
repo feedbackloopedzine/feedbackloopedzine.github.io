@@ -1,7 +1,7 @@
 # Feedback Network Zine
 
 **Project name:** Feedback Network  
-**Description:** A DIY zine exploring what bands can teach us about teamwork, projects and ways of working.  
+**Description:** A DIY zine exploring teamwork, projects and ways of working.  
 **Status:** Work in progress.  
 
 <!-- Future - **Credits:** Written and produced by Robert Moss. -->
