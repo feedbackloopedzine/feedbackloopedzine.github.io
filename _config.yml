@@ -14,7 +14,7 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 locale: "en-GB"
-catalogue_number: "FNZ-002"
+catalogue_number: "FLZ-002"
 title: Feedback Looped Zine
 email: "feedbackloopedzine@gmail.com"
 description: >- # this means to ignore newlines until "baseurl:"
@@ -60,7 +60,7 @@ plugins:
   - jekyll-include-cache
 
 author:
-  name   : "Feedback Network"
+  name   : "Feedback Looped"
   avatar : "/assets/images/bio-photo.jpg"
   bio    : "A DIY zine exploring teamwork, projects and ways of working."
   links:
