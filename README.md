@@ -1,12 +1,17 @@
 # Feedback Network Zine
 
-**Project name:** Feedback Network <br>
-**Description:** A DIY zine exploring what bands can teach us about teamwork, projects and ways of working. <br>
-**Website:** <!-- A link to the published GitHub Pages site. --> <br>
-**Status:** Work in progress. <br>
+**Project name:** Feedback Network  
+**Description:** A DIY zine exploring what bands can teach us about teamwork, projects and ways of working.  
+**Status:** Work in progress.  
 <!-- **Credits:** Written and produced by Robert Moss. -->
 
-Forked from **Minimal Mistakes**. Click [**Use this template**](https://github.com/mmistakes/mm-github-pages-starter/generate) button above for the quickest method of getting started with the [Minimal Mistakes Jekyll theme](https://github.com/mmistakes/minimal-mistakes).
+## Website  
+
+Website coming soon.
+<!-- A link to the published GitHub Pages site. --> <br>
+
+## About this repository
+This repository hosts the Feedback Network website using GitHub Pages and the Minimal Mistakes Jekyll theme.
 
 <!-- 
 
