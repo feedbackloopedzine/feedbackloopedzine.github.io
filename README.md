@@ -1,4 +1,11 @@
-# Minimal Mistakes remote theme starter
+# Feedback Network Zine
+
+**Project name:** Feedback Network
+**Description:** A DIY zine exploring what bands can teach us about teamwork, projects and ways of working.
+**Website:** A link to the published GitHub Pages site.
+**Status:** Work in progress.
+[//]: **Credits:** Written and produced by Robert Moss.
+<!-- **Credits:** Written and produced by Robert Moss. -->
 
 Click [**Use this template**](https://github.com/mmistakes/mm-github-pages-starter/generate) button above for the quickest method of getting started with the [Minimal Mistakes Jekyll theme](https://github.com/mmistakes/minimal-mistakes).
 
