@@ -61,7 +61,7 @@ plugins:
 
 author:
   name   : "Feedback Looped"
-  avatar : "/assets/images/bio-photo.jpg"
+  avatar : "/assets/images/GH_Bio_Pic.png"
   bio    : "A DIY zine exploring teamwork, projects and ways of working."
   links:
     - label: "Email"
