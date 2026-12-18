@@ -8,7 +8,7 @@
 
 ## Website
 
-Website coming soon. <!-- Add link to the published GitHub Pages site. -->
+https://feedbackloopedzine.github.io/
 
 ## About this repository
 This repository hosts the Feedback Network website using GitHub Pages and the Minimal Mistakes Jekyll theme.
