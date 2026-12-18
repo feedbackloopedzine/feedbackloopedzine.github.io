@@ -2,7 +2,7 @@
 
 **Project name:** Feedback Network  
 **Description:** A DIY zine exploring teamwork, projects and ways of working.  
-**Status:** Work in progress.  
+**Status:** Work in progress.
 
 <!-- Future - **Credits:** Written and produced by Robert Moss. -->
 
@@ -11,4 +11,5 @@
 https://feedbackloopedzine.github.io/
 
 ## About this repository
+
 This repository hosts the Feedback Network website using GitHub Pages and the Minimal Mistakes Jekyll theme.
