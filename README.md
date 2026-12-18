@@ -1,7 +1,8 @@
 # Feedback Network Zine
 
-**Project name:** Feedback Network FNZ-002  
-**Description:** A DIY zine exploring teamwork, projects and ways of working.  
+**Project Name:** Feedback Network  
+**Catalogue Number:** FNZ-002  
+**Description:** A space for DIY zine exploring teamwork, projects and ways of working.  
 **Status:** Work in progress.
 
 <!-- Future - **Credits:** Written and produced by Robert Moss. -->
