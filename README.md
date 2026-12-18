@@ -1,7 +1,7 @@
-# Feedback Network Zine
+# Feedback Looped Zine
 
-**Project Name:** Feedback Network  
-**Catalogue Number:** FNZ-002  
+**Project Name:** Feedback Looped  
+**Catalogue Number:** FLZ-002  
 **Description:** A space for DIY zine exploring teamwork, projects and ways of working.  
 **Status:** Work in progress.
 
