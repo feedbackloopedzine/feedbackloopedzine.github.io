@@ -1,6 +1,6 @@
 # Feedback Network Zine
 
-**Project name:** Feedback Network FNZ-001  
+**Project name:** Feedback Network FNZ-002  
 **Description:** A DIY zine exploring teamwork, projects and ways of working.  
 **Status:** Work in progress.
 
