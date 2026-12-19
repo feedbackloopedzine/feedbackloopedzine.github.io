@@ -20,6 +20,10 @@ email: "feedbackloopedzine@gmail.com"
 description: >- # this means to ignore newlines until "baseurl:"
   A space for a DIY zine exploring teamwork, projects and ways of working.
 
+# Added custom analytics from goatcounter
+analytics:
+  provider: "custom"
+
 # twitter_username:
 github_username: "feedbackloopedzine"
 minimal_mistakes_skin: "default" # "default", "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise", "catppuccin_latte", "catppuccin_mocha"
